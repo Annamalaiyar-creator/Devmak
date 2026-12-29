@@ -6,7 +6,7 @@ export const ORGANIZATION = {
   "@id": "#organization",
   "name": "DEVMAK Technologies",
   "slogan": "Business Made Simple",
-  "telephone": "+917094403000",
+  "telephone": "+917904403000",
   "description": "DEVMAK Technologies builds websites, mobile apps, CRM software and AI automation, then brings you customers with SEO, Meta ads, video, posters and logos.",
   "makesOffer": [
     {

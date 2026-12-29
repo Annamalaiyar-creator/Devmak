@@ -1,12 +1,12 @@
 // ---------- Change your company details here ----------
 export const BRAND = {
   name: 'DEVMAK Technologies',
-  whatsapp: '917094403000', // country code + number, no + or spaces
-  phone: '+91 7094403000',
-  email: 'hello@example.com',
-  sample: true, // set to false once the real email is in
+  whatsapp: '917904403000', // country code + number, no + or spaces
+  phone: '+91 7904403000',
+  email: 'sales@devmak.in',
+  sample: false, // set to false once the real email is in
 };
 
-export const SITE_URL = ''; // your domain, for example 'https://www.example.com'
+export const SITE_URL = 'https://devmak.in'; // your domain, no slash at the end
 export const GA_ID = ''; // Google Analytics Measurement ID, starts with G-
 export const SEARCH_CONSOLE = ''; // the code inside content="..." of Google's HTML tag

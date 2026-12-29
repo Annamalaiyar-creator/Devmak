@@ -13,7 +13,7 @@ export const POSTS = [
     "ask": {
       "title": "Need a CRM for your team?",
       "text": "Tell us how you handle enquiries today. We build CRM software with lead tracking, follow-up reminders, staff logins and daily reports.",
-      "whatsapp": "https://wa.me/917094403000?text=Hello%20DEVMAK%20Technologies%2C%20I%20would%20like%20to%20know%20more%20about%20CRM%20software."
+      "whatsapp": "https://wa.me/917904403000?text=Hello%20DEVMAK%20Technologies%2C%20I%20would%20like%20to%20know%20more%20about%20CRM%20software."
     },
     "body": [
       [
@@ -142,7 +142,7 @@ export const POSTS = [
     "ask": {
       "title": "Planning HR software?",
       "text": "We build HRMS software, including BUSINZ HRMS, which covers shifts, attendance, leave, overtime and payslips behind one login.",
-      "whatsapp": "https://wa.me/917094403000?text=Hello%20DEVMAK%20Technologies%2C%20I%20would%20like%20to%20know%20more%20about%20HRMS%20software."
+      "whatsapp": "https://wa.me/917904403000?text=Hello%20DEVMAK%20Technologies%2C%20I%20would%20like%20to%20know%20more%20about%20HRMS%20software."
     },
     "body": [
       [
@@ -263,7 +263,7 @@ export const POSTS = [
     "ask": {
       "title": "Want your site checked?",
       "text": "We look at what holds your site back, fix it, and plan the pages and articles people search for.",
-      "whatsapp": "https://wa.me/917094403000?text=Hello%20DEVMAK%20Technologies%2C%20I%20would%20like%20an%20SEO%20check%20for%20my%20website."
+      "whatsapp": "https://wa.me/917904403000?text=Hello%20DEVMAK%20Technologies%2C%20I%20would%20like%20an%20SEO%20check%20for%20my%20website."
     },
     "body": [
       [
@@ -387,7 +387,7 @@ export const POSTS = [
     "ask": {
       "title": "Planning Facebook or Instagram ads?",
       "text": "We test audiences and creatives, and show you the cost of every lead in a plain weekly report.",
-      "whatsapp": "https://wa.me/917094403000?text=Hello%20DEVMAK%20Technologies%2C%20I%20would%20like%20to%20know%20more%20about%20Meta%20ads."
+      "whatsapp": "https://wa.me/917904403000?text=Hello%20DEVMAK%20Technologies%2C%20I%20would%20like%20to%20know%20more%20about%20Meta%20ads."
     },
     "body": [
       [
@@ -510,7 +510,7 @@ export const POSTS = [
     "ask": {
       "title": "Want a price for your website?",
       "text": "Tell us what you need. After a short call, you get a written quote that lists each item, so you can remove what you do not need.",
-      "whatsapp": "https://wa.me/917094403000?text=Hello%20DEVMAK%20Technologies%2C%20I%20would%20like%20a%20quote%20for%20a%20website."
+      "whatsapp": "https://wa.me/917904403000?text=Hello%20DEVMAK%20Technologies%2C%20I%20would%20like%20a%20quote%20for%20a%20website."
     },
     "body": [
       [
