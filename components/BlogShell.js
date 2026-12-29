@@ -1,11 +1,11 @@
 import Header from './Header';
 
-export default function BlogShell({ art = 'track', color, post = false, textRight = false, head, children }) {
+export default function BlogShell({ art = 'track', color, post = false, textRight = false, active, head, children }) {
   return (
     <>
       {color && <style>{`:root{--set:${color}}html{background:${color}}`}</style>}
       <div id="cut" />
-      <Header />
+      <Header active={active} />
       <main>
         <section className={`hero${post ? ' art' : ''}${textRight ? ' r' : ''}`}>
           <picture>
@@ -16,7 +16,7 @@ export default function BlogShell({ art = 'track', color, post = false, textRigh
         </section>
         <section className="body">{children}</section>
       </main>
-      <footer><span>© 2026 DEVMAK Technologies</span><a href="/">Home</a><a href="/blog/">Blog</a><a href="/#contact">Contact</a></footer>
+      <footer><span>© 2026 DEVMAK Technologies</span><a href="/">Home</a><a href="/blog/">Blog</a><a href="/#contact">Contact</a><a href="/privacy/">Privacy</a></footer>
     </>
   );
 }

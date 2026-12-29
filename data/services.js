@@ -7,6 +7,10 @@ export const SERVICES = [
     "color": "#0d4c5e",
     "title": "Software and websites",
     "text": "Website development and mobile apps, designed and coded around the way your team already works.",
+    "link": [
+      "Website development",
+      "/services/website-development/"
+    ],
     "points": [
       "Business websites and online stores",
       "Web and mobile apps",
@@ -32,7 +36,7 @@ export const SERVICES = [
     ],
     "link": [
       "CRM software",
-      "/blog/what-is-crm-software/"
+      "/services/crm-software/"
     ]
   },
   {
@@ -64,7 +68,7 @@ export const SERVICES = [
     ],
     "link": [
       "SEO services",
-      "/blog/what-are-seo-services/"
+      "/services/seo-services/"
     ]
   },
   {
@@ -82,7 +86,7 @@ export const SERVICES = [
     ],
     "link": [
       "ad campaigns",
-      "/blog/how-much-do-meta-ads-cost/"
+      "/services/meta-ads/"
     ]
   },
   {

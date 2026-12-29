@@ -29,7 +29,7 @@ export default function Contact() {
           </form>
           {BRAND.sample && <p id="sam">Sample contact details, to be replaced before launch.</p>}
         </div>
-        <footer><span>© 2026 <span>{BRAND.name}</span></span><a href="#services">Services</a><a href="#strategy">Strategy</a><a href="#projects">Projects</a><a href="#faq">FAQ</a><a href="#home">Back to start</a></footer>
+        <footer><span>© 2026 <span>{BRAND.name}</span></span><a href="#services">Services</a><a href="#strategy">Strategy</a><a href="#projects">Projects</a><a href="#faq">FAQ</a><a href="/privacy/">Privacy</a><a href="#home">Back to start</a></footer>
       </div>
     </section>
   );

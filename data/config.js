@@ -8,5 +8,5 @@ export const BRAND = {
 };
 
 export const SITE_URL = 'https://devmak.in'; // your domain, no slash at the end
-export const GA_ID = ''; // Google Analytics Measurement ID, starts with G-
+export const GA_ID = 'G-NGS5VF6995'; // Google Analytics Measurement ID, starts with G-
 export const SEARCH_CONSOLE = ''; // the code inside content="..." of Google's HTML tag

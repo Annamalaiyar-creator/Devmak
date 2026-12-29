@@ -1,5 +1,6 @@
 'use client';
 import { useEffect } from 'react';
+import canDraw3d from '../lib/canDraw3d';
 import startFilmControls from '../lib/filmControls';
 
 // The 3D code runs once per page load and draws on <canvas id="stage">.
@@ -15,6 +16,7 @@ export default function Film() {
     if (started) return;
     started = true;
     startFilmControls();
+    if (!canDraw3d()) { window.loader.fail(); return; }
     (async () => {
       try {
         for (const f of ['three.min', 'RoundedBoxGeometry', 'screens', 'film']) await load(`/film/${f}.js`);

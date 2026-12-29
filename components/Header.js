@@ -5,7 +5,7 @@ import { HeaderLogo } from './Logo';
 const LINKS = [['services', 'Services'], ['strategy', 'Strategy'], ['projects', 'Projects'], ['faq', 'FAQ'], ['blog', 'Blog'], ['contact', 'Contact']];
 
 // "home" is true on the main page, where links jump within the film.
-export default function Header({ home = false }) {
+export default function Header({ home = false, active = 'blog' }) {
   const [open, setOpen] = useState(false);
   useEffect(() => {
     const close = () => setOpen(false);
@@ -20,7 +20,7 @@ export default function Header({ home = false }) {
       <a className="id" href={home ? '#home' : '/'} onClick={close}><HeaderLogo /></a>
       <nav id="nav" aria-label="Main">
         {LINKS.map(([id, label]) => (
-          <a key={id} href={id === 'blog' ? '/blog/' : (home ? '#' : '/#') + id} className={!home && id === 'blog' ? 'on' : undefined} onClick={close}>{label}</a>
+          <a key={id} href={id === 'blog' ? '/blog/' : (home ? '#' : '/#') + id} className={!home && id === active ? 'on' : undefined} onClick={close}>{label}</a>
         ))}
       </nav>
       <button id="mb" type="button" aria-expanded={open} aria-controls="nav" onClick={() => setOpen(!open)}>{open ? 'Close' : 'Menu'}</button>
